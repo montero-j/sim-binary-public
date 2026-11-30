@@ -6,7 +6,7 @@ version: 1.0.0
 date-released: 2026-11-30
 license: MIT
 repository-code: "https://github.com/montero-j/sim-binary-public"
-# doi: 10.5281/zenodo.XXXXXXX   # uncomment with the Zenodo concept DOI
+doi: 10.5281/zenodo.24683845
 keywords:
   - granular materials
   - silo discharge

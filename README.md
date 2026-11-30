@@ -1,7 +1,7 @@
 # sim-binary-public
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-<!-- Replace XXXXXXX with the Zenodo concept DOI once the first release is archived. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24683845.svg)](https://doi.org/10.5281/zenodo.24683845)
+<!-- Replace 24683845 with the Zenodo concept DOI once the first release is archived. -->
 
 Simulation code, data-generation workflow and analysis scripts accompanying the
 manuscript
@@ -26,7 +26,7 @@ the software:
   circular grains on the clogging dynamics of polygonal particles* (submitted).
   <!-- Add journal, volume, pages and DOI once published. -->
 - **Software:** J. Montero, L. A. Pugnaloni and C. M. Carlevaro,
-  *sim-binary-public*, Zenodo, https://doi.org/10.5281/zenodo.XXXXXXX.
+  *sim-binary-public*, Zenodo, https://doi.org/10.5281/zenodo.24683845.
 
 Citation metadata are also provided in [`CITATION.cff`](CITATION.cff) (GitHub
 shows a "Cite this repository" button) and [`.zenodo.json`](.zenodo.json).
