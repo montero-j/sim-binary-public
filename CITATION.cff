@@ -3,7 +3,7 @@ message: "If you use this software, please cite the article and the archived sof
 title: "sim-binary-public: DEM simulation and analysis of clogging in a silo with binary mixtures of polygonal and small circular grains"
 type: software
 version: 1.0.0
-date-released: 2026-11-26
+date-released: 2026-11-30
 license: MIT
 repository-code: "https://github.com/montero-j/sim-binary-public"
 # doi: 10.5281/zenodo.XXXXXXX   # uncomment with the Zenodo concept DOI
